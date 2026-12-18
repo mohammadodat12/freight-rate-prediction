@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+
+data/train_test.csv
+data/validation.csv
+
+reports/backtest_sep_oct.csv
